@@ -2,11 +2,6 @@
 
 `modio` is a read-only client for the mod.io REST API v1, signed with a user's personal access token. Mortar imports it; it imports only go-httpkit and never a consumer package.
 
-## Gate
-
-`gate` is the command. Each override in `.gate.toml` is there because a runner
-cannot resolve that check from PATH.
-
 ## Shape
 
 - `Client.get` is the single request path: it refuses an empty token before sending (ErrNoToken), caps the body, refuses cross-origin redirects so the token stays with the API, and turns a 429 into a `*httpkit.RateLimitError` carrying Retry-After.
