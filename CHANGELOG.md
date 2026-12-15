@@ -6,6 +6,10 @@ Notable changes to `go-modio`. The format follows
 
 ## [Unreleased]
 
+### Changed
+
+- Updated dependencies (go-httpkit v0.3.3).
+
 ## [0.2.0] - 2026-11-21
 
 ### Removed
