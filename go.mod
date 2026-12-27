@@ -10,7 +10,7 @@ tool (
 	golang.org/x/vuln/cmd/govulncheck
 )
 
-require github.com/Rethunk-Tech/go-httpkit v0.3.3
+require github.com/Rethunk-Tech/go-httpkit v0.3.4
 
 require (
 	4d63.com/gocheckcompilerdirectives v1.4.0 // indirect
